@@ -1,0 +1,47 @@
+# Task List
+
+- [x] Project Setup
+    - [x] Initialize project directory and virtual environment
+    - [x] Create `requirements.txt`
+- [x] Implementation Planning
+    - [x] Create `implementation_plan.md`
+- [x] Core Simulation Logic
+    - [x] Implement Monte Carlo simulation function
+    - [x] Handle tax, fees, leverage, and currency effects
+- [x] UI Development (Streamlit)
+    - [x] Sidebar for global settings (Duration, Trials, etc.)
+    - [x] Input section for multiple assets (Risk, Return, Type, etc.)
+    - [x] Main display for graphs (Matplotlib/Plotly)
+    - [x] Main display for statistics (Median, Mean)
+- [x] Verification
+    - [x] Run application and verify inputs
+    - [x] Verify calculation logic
+- [x] Documentation
+    - [x] Create `walkthrough.md`
+    - [ ] Create `README.md`
+- [x] Portfolio Implementation (Phase 2)
+    - [x] Plan Portfolio Logic (Correlation, Weights)
+    - [x] Update `simulation.py` for Portfolio Stats
+    - [x] Update `app.py` UI for Asset Universe & Correlations
+    - [x] Update `app.py` UI for Portfolio Creation (Weights)
+    - [x] Implement Efficient Frontier Visualization
+    - [x] Verify Portfolio Calculations
+- [x] UI Refinement (Phase 3)
+    - [x] Implement Mode Selection (Simple vs Portfolio)
+    - [x] Restore Simple Mode UI logic
+    - [x] Add Percentile Range (10-90%) to Portfolio Chart
+    - [x] UI Refinement (Phase 3)
+    - [x] Implement Mode Selection (Simple vs Portfolio)
+    - [x] Restore Simple Mode UI logic
+    - [x] Add Percentile Range (10-90%) to Portfolio Chart
+    - [x] Verify Mode Switching
+- [x] Advanced Features (Phase 4)
+    - [x] Add `scipy` to requirements
+    - [x] Feature 1: Optimal Portfolio Solver (Sharpe/MinVol)
+    - [x] Feature 5: Inflation Adjustment (Real Value)
+    - [x] Feature 6: Max Drawdown Analysis
+    - [x] Feature 3: Withdrawal Strategy Simulation
+    - [x] Feature 4: Rebalancing vs Buy & Hold Logic
+    - [x] Verify Advanced Features
+
+
